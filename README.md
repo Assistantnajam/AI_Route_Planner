@@ -189,5 +189,4 @@ pip install -r requirements.txt
 
 ## 👤 Author
 
-**Your Name**
 BS Software Engineer (Syed Najam ul Hassan) — AI Subject Project
